@@ -4,7 +4,7 @@ import axios from 'axios';
    Axios Instance
 ================================ */
 const API = axios.create({
-  baseURL: 'http://localhost:5000/api',
+  baseURL: 'https://recipe-project-back.onrender.com/api',
 });
 
 /* ===============================
